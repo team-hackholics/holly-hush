@@ -6,6 +6,10 @@
 
 **Live site:** [holly-hush.amplify.app](https://holly-hush.amplify.app)
 
+[![Holly Hush film preview: animal friends around a glowing gift, then the app drawing names and repairing the draw](docs/media/holly-hush-film-preview.webp)](https://drive.google.com/file/d/1xrY_60S_YLfiBMjFoYOqp6vuA7oKUsM1/view?usp=sharing)
+
+**Watch video:** [Holly Hush in two minutes](https://drive.google.com/file/d/1xrY_60S_YLfiBMjFoYOqp6vuA7oKUsM1/view?usp=sharing) (sound on). The app was recorded live in demo mode, with made-up names.
+
 Most Secret Santa sites let the organiser see every match, and one dropout means starting over. Until the pairs open, Holly Hush keeps every match private, even from the host, and it fixes the draw when someone drops out.
 
 A host sets a budget and the pairs who must not match, then draws the names. Each person sees only their own recipient and that person's wishlist. Until the pairs open, nobody sees the full list of matches, not even the host. Once everyone has ticked "ready" on or after the exchange day (or three days after it), the group’s members see everyone’s first names on one board.
